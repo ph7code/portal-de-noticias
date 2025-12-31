@@ -1,0 +1,25 @@
+.mais-lidas-text{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 1216px;
+  height: 32px;
+  margin-top: 12px;
+  color: var(--text-color-secondary)
+}
+.ver-tudo{
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.mais-lidas-img{
+  width: 1216px;
+  height: 234px;
+  display: flex;
+  gap: 16px;
+}
+.mais-lidas-img img{
+  max-width: 296px;
+  max-height: 160px;
+  margin: 24px 0px;
+}

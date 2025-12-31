@@ -1,8 +1,11 @@
 nav{
+  width: 1280px;
+  height: 72px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   color: var(--text-color-primary);
+  padding: 20px 32px;
 }
 .menu{
   display: flex;
@@ -16,4 +19,23 @@ nav{
 .buscar{
   display: flex;
   gap: 8px;
+}
+.nav2{
+  width: 1280px;
+  height: 48px;
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 32px;
+  color: var(--stroke-color);
+  border-bottom: 2px solid var(--stroke-color);
+  border-top:2px solid var(--stroke-color);
+}
+.nav2 p{
+  color: var(--text-color-secondary);
+}
+.nav2 a{
+  text-decoration: none;
+}
+.nav2 P:hover{
+  color: var(--brand-color-light);
 }
