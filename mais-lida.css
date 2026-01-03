@@ -1,3 +1,7 @@
+.mais-lidas{
+  margin-bottom: 80px;
+}
+
 .mais-lidas-text{
   display: flex;
   align-items: center;
@@ -5,7 +9,8 @@
   width: 1216px;
   height: 32px;
   margin-top: 12px;
-  color: var(--text-color-secondary)
+  color: var(--text-color-secondary);
+  margin-bottom: 24px
 }
 .ver-tudo{
   display: flex;
@@ -17,9 +22,83 @@
   height: 234px;
   display: flex;
   gap: 16px;
+  position: relative;
 }
 .mais-lidas-img img{
   max-width: 296px;
   max-height: 160px;
-  margin: 24px 0px;
+  position: relative;
+  margin-bottom: 10px;
+}
+.mais-lidas-img-item{
+  position: relative;
+}
+.mais-lidas-img-item span{
+  position: absolute;
+  left: 8px;
+  top: 8px;
+  padding: 4px 8px;
+  background-color: var(--brand-color-dark);
+  font: 500 10px/1.2 var(--font-family);
+  border-radius: 4px;
+  text-transform: uppercase;
+  letter-spacing: 4%;
+  color: var(--text-color-secondary);
+  box-shadow: 0px 4px 16px rgb(2, 6, 23);
+    &::before{
+      position: absolute;
+      background: linear-gradient(
+        180deg,
+        transparent 0%
+        #020617 80%
+      );
+    inset: 0;
+    top: 50%;
+    }
+}
+.mais-lidas-img-item p{
+color: var(--text-color-primary);
+font: var(--h2);
+font-family: 'archivo';
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-bottom: 80px;
+}
+
+
+.heading{
+  display: flex;
+  justify-content: space-between;
+}
+.heading a{
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text-color-secondary);
+    &:hover{
+      color: var(--brand-color-light);
+      &:hover span {
+      background-image: url(/assets/icones/ArrowRight\ \(4\).svg);
+    }
+    }
+}
+.heading a span{
+  background-image: url(/assets/icones/ArrowRight\ \(3\).svg);
+  width: 16px;
+  height: 16px;
+  &:hover{
+    background-image: url(/assets/icones/ArrowRight\ \(4\).svg);
+    width: 16px;
+    height: 16px;
+  }
+}
+.heading div{
+  color: var(--text-color-primary);
+  font: var(--text-sm);
+}
+h3{
+  font: var(--h3);
 }
