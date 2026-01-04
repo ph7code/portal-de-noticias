@@ -1,0 +1,29 @@
+aside{
+  width: 488px;
+  height: 856px;
+}
+aside img[src*="Image.png"]{
+  margin-bottom: 32px;
+}
+
+aside p{
+  margin-top: 8px;
+  color: var(--text-color-secondary);
+}
+#cards{
+  width: 488px;
+  height: 72px;
+  margin: 0;
+}
+#cards img{
+  width: 72px;
+  height: 72px;
+}
+.strong{
+  color: var(--text-color-secondary);
+}
+.section{
+  display: flex;          
+  flex-direction: column;
+  gap: 41px;
+}

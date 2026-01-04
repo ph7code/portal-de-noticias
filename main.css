@@ -83,7 +83,7 @@
   left: 12px;
   right: 12px;
   font: var(--h3);
-  color: var(--text-color-primary);
+  color: var(--text-color-secondary);
   
 }
 .content-tag2{
@@ -121,6 +121,7 @@
   font: 500 10px/1.2 var(--font-family);
   border-radius: 4px;
   text-transform: uppercase;
+  color: var(--text-color-secondary);
     &::before{
       position: absolute;
       background: linear-gradient(
@@ -160,6 +161,7 @@
   -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
   overflow: hidden;
+  color: var(--text-color-secondary);
 }
 .img4{
   position: relative;
@@ -187,6 +189,7 @@
   -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
   overflow: hidden;
+  color: var(--text-color-secondary);
   
 }
 .img5{
@@ -216,6 +219,7 @@
   -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
   overflow: hidden;
+  color: var(--text-color-secondary);
   
 }
 .img1 img{
